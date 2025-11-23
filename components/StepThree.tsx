@@ -46,7 +46,7 @@ export const StepThree: React.FC<StepThreeProps> = ({ data, updateData, onNext, 
 
   return (
     <div className="animate-fade-in-up w-full max-w-xl mx-auto px-4">
-       <h1 className="text-3xl md:text-4xl font-bold text-center text-xp-yellow mb-4 leading-tight">
+       <h1 className="text-3xl md:text-4xl font-bold text-center text-xp-blue mb-4 leading-tight">
         Já estamos analisando suas<br /> informações!
       </h1>
       <p className="text-center text-gray-400 mb-10 text-sm md:text-base">
@@ -62,7 +62,7 @@ export const StepThree: React.FC<StepThreeProps> = ({ data, updateData, onNext, 
              type="text" 
              value={data.user.name}
              onChange={(e) => handleChange('name', e.target.value)}
-             className={`w-full bg-gray-100 text-gray-900 p-3 rounded-sm focus:outline-none focus:ring-2 ${errors.name ? 'ring-2 ring-red-500' : 'focus:ring-xp-yellow'}`}
+             className={`w-full bg-gray-100 text-gray-900 p-3 rounded-sm focus:outline-none focus:ring-2 ${errors.name ? 'ring-2 ring-red-500' : 'focus:ring-xp-blue'}`}
              placeholder="Seu nome completo"
            />
         </div>
@@ -74,7 +74,7 @@ export const StepThree: React.FC<StepThreeProps> = ({ data, updateData, onNext, 
              type="email" 
              value={data.user.email}
              onChange={(e) => handleChange('email', e.target.value)}
-             className={`w-full bg-gray-100 text-gray-900 p-3 rounded-sm focus:outline-none focus:ring-2 ${errors.email ? 'ring-2 ring-red-800 bg-red-50' : 'focus:ring-xp-yellow'}`}
+             className={`w-full bg-gray-100 text-gray-900 p-3 rounded-sm focus:outline-none focus:ring-2 ${errors.email ? 'ring-2 ring-red-800 bg-red-50' : 'focus:ring-xp-blue'}`}
              placeholder="exemplo@email.com"
            />
            {errors.email && <p className="text-red-500 text-xs mt-1">{errors.email}</p>}
@@ -87,7 +87,7 @@ export const StepThree: React.FC<StepThreeProps> = ({ data, updateData, onNext, 
              type="text" 
              value={data.user.cpf}
              onChange={(e) => handleChange('cpf', e.target.value)}
-             className={`w-full bg-gray-100 text-gray-900 p-3 rounded-sm focus:outline-none focus:ring-2 ${errors.cpf ? 'ring-2 ring-red-500' : 'focus:ring-xp-yellow'}`}
+             className={`w-full bg-gray-100 text-gray-900 p-3 rounded-sm focus:outline-none focus:ring-2 ${errors.cpf ? 'ring-2 ring-red-500' : 'focus:ring-xp-blue'}`}
              placeholder="000.000.000-00"
            />
         </div>
@@ -99,7 +99,7 @@ export const StepThree: React.FC<StepThreeProps> = ({ data, updateData, onNext, 
              type="tel" 
              value={data.user.phone}
              onChange={(e) => handleChange('phone', e.target.value)}
-             className={`w-full bg-gray-100 text-gray-900 p-3 rounded-sm focus:outline-none focus:ring-2 ${errors.phone ? 'ring-2 ring-red-500' : 'focus:ring-xp-yellow'}`}
+             className={`w-full bg-gray-100 text-gray-900 p-3 rounded-sm focus:outline-none focus:ring-2 ${errors.phone ? 'ring-2 ring-red-500' : 'focus:ring-xp-blue'}`}
              placeholder="(00) 00000-0000"
            />
         </div>
@@ -117,7 +117,7 @@ export const StepThree: React.FC<StepThreeProps> = ({ data, updateData, onNext, 
             {data.user.agreed && <Check size={16} className="text-black" />}
           </div>
           <p className="text-xs text-gray-300 leading-tight">
-            Ao aceitar, você autoriza que a Key Invest colete seus dados pessoais de acordo com a nossa <a href="#" className="text-xp-yellow underline">Política de Privacidade.</a>
+            Ao aceitar, você autoriza que a Key Invest colete seus dados pessoais de acordo com a nossa <a href="#" className="text-xp-blue underline">Política de Privacidade.</a>
           </p>
         </div>
 

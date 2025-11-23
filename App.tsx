@@ -44,12 +44,12 @@ function App() {
   };
 
   return (
-    <div className="min-h-screen bg-black text-white font-sans selection:bg-xp-yellow selection:text-black flex flex-col">
+    <div className="min-h-screen bg-black text-white font-sans selection:bg-xp-blue selection:text-black flex flex-col">
       
       {/* Header/Nav Spacer */}
       <nav className="h-16 border-b border-zinc-900 flex items-center justify-center mb-8">
         <span className="text-xl font-bold tracking-tighter uppercase">
-          KEY INVEST <span className="text-xp-yellow">SIMULATOR</span>
+          KEY INVEST <span className="text-xp-blue">SIMULATOR</span>
         </span>
       </nav>
 

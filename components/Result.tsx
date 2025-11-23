@@ -57,7 +57,7 @@ export const Result: React.FC<ResultProps> = ({ data, onReset }) => {
   return (
     <div className="animate-fade-in-up w-full max-w-6xl mx-auto px-4 pb-20">
       <div className="text-center mb-10">
-        <h1 className="text-3xl md:text-5xl font-bold text-xp-yellow mb-2">
+        <h1 className="text-3xl md:text-5xl font-bold text-xp-blue mb-2">
           Resultado da Simulação
         </h1>
         <p className="text-gray-400">Projeção estimada para {data.user.name}</p>
@@ -76,7 +76,7 @@ export const Result: React.FC<ResultProps> = ({ data, onReset }) => {
           </div>
 
           <div className="bg-gradient-to-br from-zinc-800 to-zinc-900 border border-zinc-700 p-6 rounded-sm relative overflow-hidden">
-            <div className="flex items-center space-x-2 mb-4 text-xp-yellow">
+            <div className="flex items-center space-x-2 mb-4 text-xp-blue">
               <Sparkles size={20} />
               <h3 className="font-bold uppercase tracking-wide text-sm">Análise IA</h3>
             </div>
@@ -124,8 +124,8 @@ export const Result: React.FC<ResultProps> = ({ data, onReset }) => {
               >
                 <defs>
                   <linearGradient id="colorPortfolio" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="5%" stopColor="#FACC15" stopOpacity={0.3}/>
-                    <stop offset="95%" stopColor="#FACC15" stopOpacity={0}/>
+                    <stop offset="5%" stopColor="#38BDF8" stopOpacity={0.3}/>
+                    <stop offset="95%" stopColor="#38BDF8" stopOpacity={0}/>
                   </linearGradient>
                 </defs>
                 <CartesianGrid strokeDasharray="3 3" stroke="#333" vertical={false} />
@@ -151,7 +151,7 @@ export const Result: React.FC<ResultProps> = ({ data, onReset }) => {
                 <Area 
                   type="monotone" 
                   dataKey="Portfolio" 
-                  stroke="#FACC15" 
+                  stroke="#38BDF8" 
                   strokeWidth={3}
                   fillOpacity={1} 
                   fill="url(#colorPortfolio)" 
@@ -168,7 +168,7 @@ export const Result: React.FC<ResultProps> = ({ data, onReset }) => {
           </div>
           <div className="flex justify-center items-center mt-4 space-x-6 text-sm">
              <div className="flex items-center">
-                <div className="w-3 h-3 bg-xp-yellow rounded-full mr-2"></div>
+                <div className="w-3 h-3 bg-xp-blue rounded-full mr-2"></div>
                 <span className="text-gray-300">Seu Investimento</span>
              </div>
              <div className="flex items-center">

@@ -11,7 +11,7 @@ interface StepTwoProps {
 export const StepTwo: React.FC<StepTwoProps> = ({ data, updateData, onNext, onBack }) => {
   return (
     <div className="animate-fade-in-up w-full max-w-5xl mx-auto px-4">
-      <h1 className="text-3xl md:text-4xl font-bold text-center text-xp-yellow mb-4 leading-tight">
+      <h1 className="text-3xl md:text-4xl font-bold text-center text-xp-blue mb-4 leading-tight">
         Precisamos conhecer um pouco<br /> mais sobre o seu perfil
       </h1>
       <p className="text-center text-gray-400 mb-12 max-w-4xl mx-auto font-light text-sm md:text-base leading-relaxed">
@@ -36,7 +36,7 @@ export const StepTwo: React.FC<StepTwoProps> = ({ data, updateData, onNext, onBa
               `}
             >
               {/* Left Border indicator */}
-              <div className={`absolute left-0 top-0 bottom-0 w-1 transition-colors duration-300 ${isSelected ? 'bg-xp-yellow' : 'bg-transparent group-hover:bg-zinc-600'}`} />
+              <div className={`absolute left-0 top-0 bottom-0 w-1 transition-colors duration-300 ${isSelected ? 'bg-xp-blue' : 'bg-transparent group-hover:bg-zinc-600'}`} />
               
               <p className="text-gray-200 text-sm md:text-base pl-4">
                 {option.label}

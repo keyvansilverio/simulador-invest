@@ -29,7 +29,7 @@ export const StepOne: React.FC<StepOneProps> = ({ data, updateData, onNext }) =>
 
   return (
     <div className="animate-fade-in-up w-full max-w-4xl mx-auto px-4">
-      <h1 className="text-3xl md:text-4xl font-bold text-center text-xp-yellow mb-4 leading-tight">
+      <h1 className="text-3xl md:text-4xl font-bold text-center text-xp-blue mb-4 leading-tight">
         Por quanto tempo e qual o valor<br /> que você quer investir?
       </h1>
       <p className="text-center text-gray-400 mb-12 max-w-2xl mx-auto font-light text-sm md:text-base">
@@ -48,7 +48,7 @@ export const StepOne: React.FC<StepOneProps> = ({ data, updateData, onNext }) =>
             value={data.initialAmount === 0 ? '' : formatCurrency(data.initialAmount)}
             onChange={handleAmountChange}
             placeholder="R$ 0,00"
-            className="w-full bg-gray-200 text-gray-900 px-6 py-4 text-lg rounded-sm focus:outline-none focus:ring-2 focus:ring-xp-yellow transition-all text-left"
+            className="w-full bg-gray-200 text-gray-900 px-6 py-4 text-lg rounded-sm focus:outline-none focus:ring-2 focus:ring-xp-blue transition-all text-left"
           />
           <div className="text-xs text-gray-500 mt-2 ml-1 h-4">
             {data.initialAmount > 0 && data.initialAmount < 100 ? (
