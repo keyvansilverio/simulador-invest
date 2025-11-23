@@ -117,7 +117,7 @@ export const StepThree: React.FC<StepThreeProps> = ({ data, updateData, onNext, 
             {data.user.agreed && <Check size={16} className="text-black" />}
           </div>
           <p className="text-xs text-gray-300 leading-tight">
-            Ao aceitar, você autoriza que a XP colete seus dados pessoais de acordo com a nossa <a href="#" className="text-xp-yellow underline">Política de Privacidade.</a>
+            Ao aceitar, você autoriza que a Key Invest colete seus dados pessoais de acordo com a nossa <a href="#" className="text-xp-yellow underline">Política de Privacidade.</a>
           </p>
         </div>
 

@@ -16,7 +16,7 @@ export const getInvestmentAdvice = async (data: InvestmentData): Promise<string>
     const ai = new GoogleGenAI({ apiKey: process.env.API_KEY });
     
     const prompt = `
-      Você é um consultor financeiro sênior da XP Investimentos.
+      Você é um consultor financeiro sênior da Key Invest.
       
       Analise o seguinte perfil de um potencial cliente que acabou de fazer uma simulação:
       - Nome: ${data.user.name}

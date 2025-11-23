@@ -48,8 +48,8 @@ function App() {
       
       {/* Header/Nav Spacer */}
       <nav className="h-16 border-b border-zinc-900 flex items-center justify-center mb-8">
-        <span className="text-xl font-bold tracking-tighter">
-          XP <span className="text-xp-yellow">SIMULADOR</span>
+        <span className="text-xl font-bold tracking-tighter uppercase">
+          KEY INVEST <span className="text-xp-yellow">SIMULATOR</span>
         </span>
       </nav>
 
@@ -95,7 +95,7 @@ function App() {
 
       {/* Footer */}
       <footer className="py-8 text-center text-zinc-700 text-xs">
-        <p>&copy; 2024 XP Investimentos CCTVM S.A. All rights reserved.</p>
+        <p>&copy; 2024 Key Investimentos. All rights reserved.</p>
         <p className="mt-2">This is a concept demo.</p>
       </footer>
     </div>
